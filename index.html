@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PE Civil Transportation CBT Simulator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="exam-shell">
+    <header class="global-topbar">
+      <div class="exam-title" id="examTitle">CIVIL - TRANSPORTATION Exam (Practice CBT Simulator)</div>
+      <div class="top-status">
+        <div class="time-remaining" id="timeRemaining">Time Remaining 04:00:00</div>
+        <div class="question-position" id="questionPosition">0 of 0</div>
+      </div>
+    </header>
+
+    <div class="utility-bar">
+      <button class="utility-btn" id="calculatorBtn">▣ Calculator</button>
+      <div class="utility-right">
+        <label class="flag-inline"><input type="checkbox" id="flagCheckbox" /> Flag for Review</label>
+        <select id="fontSizeSelect" class="font-select">
+          <option value="normal">Normal Font</option>
+          <option value="large">Large Font</option>
+          <option value="xlarge">Extra Large Font</option>
+        </select>
+      </div>
+    </div>
+
+    <main class="main-split" id="mainSplit">
+      <section class="reference-pane">
+        <div class="ref-tab-row">
+          <button class="ref-tab active" data-tab="handbook">Reference Handbook</button>
+          <button class="ref-tab" data-tab="codes">Design Codes and Standards</button>
+        </div>
+
+        <div class="ref-pane-body">
+          <div class="handbook-view active ref-view" id="handbookView">
+            <div class="pdf-toolbar">
+              <button class="pdf-tool" id="searchToggleBtn" title="Show Search">Search</button>
+              <button class="pdf-tool" id="zoomOutBtn" title="Zoom Out">−</button>
+              <div class="pdf-page-indicator"><span id="pdfLabel">Reference Handbook</span></div>
+              <button class="pdf-tool" id="zoomInBtn" title="Zoom In">+</button>
+              <select id="zoomSelect" class="zoom-select">
+                <option value="page-fit" selected>Fit Page</option>
+                <option value="0.9">90%</option>
+                <option value="1">100%</option>
+                <option value="1.1">110%</option>
+                <option value="1.25">125%</option>
+                <option value="1.5">150%</option>
+              </select>
+            </div>
+            <div class="search-strip hidden" id="searchStrip">
+              <input type="text" id="pdfSearchInput" placeholder="Search handbook text" />
+              <button class="search-btn" id="pdfSearchBtn">Search</button>
+              <button class="search-btn" id="pdfSearchClearBtn">Clear</button>
+            </div>
+            <div class="pdf-frame-wrap">
+              <iframe id="handbookFrame" class="pdf-frame" title="Reference Handbook"></iframe>
+            </div>
+          </div>
+
+          <div class="codes-view ref-view" id="codesView">
+            <aside class="codes-sidebar">
+              <div class="codes-sidebar-header">Design Codes and Standards</div>
+              <div class="codes-note">
+                The CBT interface presents codes as a list and opens only one code or chapter at a time. Use the list below to switch the active document.
+              </div>
+              <div id="codeList" class="code-list"></div>
+            </aside>
+            <div class="codes-viewer">
+              <div class="pdf-toolbar">
+                <div class="pdf-page-indicator code-indicator" id="codeViewerLabel">Select a code to open</div>
+              </div>
+              <div class="pdf-frame-wrap">
+                <iframe id="codeFrame" class="pdf-frame" title="Design Codes and Standards"></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="splitter" id="splitter" aria-hidden="true"></div>
+
+      <section class="question-pane" id="questionPane">
+        <div class="question-header">
+          <div class="question-heading" id="questionHeading">Loading Questions...</div>
+        </div>
+
+        <div class="question-body">
+          <div class="load-banner" id="loadBanner">Reading Questions.csv...</div>
+          <div class="question-image-wrap hidden" id="questionImageWrap">
+            <img id="questionImage" class="question-image" alt="Question figure" />
+          </div>
+          <div class="question-prompt" id="questionPrompt"></div>
+          <div class="options-box" id="optionsBox"></div>
+          <div class="answer-controls">
+            <button class="action-btn" id="clearAnswerBtn">Clear Answer</button>
+            <button class="action-btn" id="revealBtn">Reveal Answer / Explanation</button>
+          </div>
+          <div class="answer-reveal hidden" id="answerReveal"></div>
+          <div class="question-meta" id="questionMeta"></div>
+          <div class="feedback-area" id="feedbackArea"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bottom-nav">
+      <div class="bottom-left">
+        <button class="nav-btn" id="endExamBtn">New Randomized Exam</button>
+        <button class="nav-btn" id="reviewScreenBtn">Review Screen</button>
+      </div>
+      <div class="bottom-right">
+        <button class="nav-btn" id="prevBtn">◀ Previous</button>
+        <button class="nav-btn primary" id="nextBtn">Next ▶</button>
+      </div>
+    </footer>
+
+    <div class="overlay hidden" id="reviewOverlay">
+      <div class="review-window">
+        <div class="review-titlebar">
+          <div>Review Period</div>
+          <button class="close-review" id="closeReviewBtn">✕</button>
+        </div>
+        <div class="review-instructions">
+          <div class="instructions-band">Instructions</div>
+          <div class="instructions-text">
+            Below is a summary of your answers. Complete questions show no label, flagged questions show a blue flag, and unanswered questions display <span class="incomplete-label">Incomplete</span>. Click any question to jump directly to it.
+          </div>
+        </div>
+        <div class="review-table-header">☰ All Section</div>
+        <div class="review-grid" id="reviewGrid"></div>
+        <div class="review-footer">
+          <button class="nav-btn" id="endReviewBtn">End Review</button>
+          <div class="review-footer-right">
+            <button class="nav-btn" id="reviewAllBtn">Review All</button>
+            <button class="nav-btn" id="reviewIncompleteBtn">Review Incomplete</button>
+            <button class="nav-btn" id="reviewFlaggedBtn">Review Flagged</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="calculatorOverlay">
+      <div class="calculator-window">
+        <div class="calculator-title">Calculator <button id="closeCalculatorBtn">✕</button></div>
+        <input id="calcDisplay" class="calc-display" value="0" readonly />
+        <div class="calc-grid">
+          <button data-calc="7">7</button><button data-calc="8">8</button><button data-calc="9">9</button><button data-calc="/">÷</button>
+          <button data-calc="4">4</button><button data-calc="5">5</button><button data-calc="6">6</button><button data-calc="*">×</button>
+          <button data-calc="1">1</button><button data-calc="2">2</button><button data-calc="3">3</button><button data-calc="-">−</button>
+          <button data-calc="0">0</button><button data-calc=".">.</button><button data-calc="=">=</button><button data-calc="+">+</button>
+          <button data-calc="(">(</button><button data-calc=")">)</button><button data-calc="C" class="wide">Clear</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="overlay" id="setupOverlay">
+      <div class="setup-window">
+        <div class="setup-titlebar">Build Randomized Exam</div>
+        <div class="setup-body">
+          <div class="setup-section">
+            <div class="setup-label">Sections</div>
+            <div class="setup-note">Choose one or more sections. The app will pull only those questions from Questions.csv, then shuffle them.</div>
+            <div class="section-actions">
+              <button class="search-btn" id="selectAllSectionsBtn">Select All</button>
+              <button class="search-btn" id="clearSectionsBtn">Clear</button>
+            </div>
+            <div id="sectionChecklist" class="section-checklist"></div>
+          </div>
+
+          <div class="setup-grid">
+            <div class="setup-field">
+              <label class="setup-label" for="questionCountInput">Question count</label>
+              <input id="questionCountInput" type="number" min="1" placeholder="Leave blank for all selected questions" />
+            </div>
+            <div class="setup-field checkbox-field">
+              <label><input id="shuffleQuestionsCheckbox" type="checkbox" checked /> Shuffle selected questions</label>
+            </div>
+            <div class="setup-field checkbox-field">
+              <label><input id="resetTimerCheckbox" type="checkbox" checked /> Reset 4-hour timer</label>
+            </div>
+          </div>
+
+          <div class="setup-actions">
+            <button class="nav-btn setup-primary" id="startExamBtn">Start Randomized Exam</button>
+          </div>
+          <div class="setup-message" id="setupMessage"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
