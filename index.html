@@ -110,6 +110,7 @@
       <div class="bottom-left">
         <button class="nav-btn" id="endExamBtn">New Randomized Exam</button>
         <button class="nav-btn" id="reviewScreenBtn">Review Screen</button>
+        <button class="nav-btn" id="submitExamBtn">Submit Exam</button>
       </div>
       <div class="bottom-right">
         <button class="nav-btn" id="prevBtn">◀ Previous</button>
@@ -152,6 +153,21 @@
           <button data-calc="1">1</button><button data-calc="2">2</button><button data-calc="3">3</button><button data-calc="-">−</button>
           <button data-calc="0">0</button><button data-calc=".">.</button><button data-calc="=">=</button><button data-calc="+">+</button>
           <button data-calc="(">(</button><button data-calc=")">)</button><button data-calc="C" class="wide">Clear</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="resultsOverlay">
+      <div class="results-window">
+        <div class="review-titlebar">
+          <div>Exam Results</div>
+          <button class="close-review" id="closeResultsBtn">✕</button>
+        </div>
+        <div class="results-body">
+          <div class="results-score" id="resultsScore">0 / 0</div>
+          <div class="results-percent" id="resultsPercent">0%</div>
+          <div class="results-message" id="resultsMessage"></div>
+          <div class="results-summary" id="resultsSummary"></div>
         </div>
       </div>
     </div>

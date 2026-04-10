@@ -714,6 +714,40 @@ button,select,input{font:inherit}
   font-weight:700;
   min-width:14px;
 }
+.results-window{
+  width:min(480px,92vw);
+  background:#fff;
+  border:2px solid #5986b0;
+}
+.results-body{
+  padding:24px 20px 28px;
+  text-align:center;
+}
+.results-score{
+  font-size:34px;
+  font-weight:700;
+  color:#0b4f84;
+}
+.results-percent{
+  margin-top:6px;
+  font-size:22px;
+  font-weight:700;
+  color:#264b69;
+}
+.results-message{
+  margin-top:14px;
+  font-size:16px;
+  line-height:1.45;
+  color:#34546f;
+}
+.results-summary{
+  margin-top:18px;
+  padding-top:16px;
+  border-top:1px solid #d7e1ea;
+  display:grid;
+  gap:10px;
+  font-size:16px;
+}
 @media (max-width: 900px){
   .setup-grid{
     grid-template-columns:1fr;

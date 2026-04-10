@@ -1,81 +1,67 @@
-Question ,Section ,Subsection,Detail,A.,B.,C.,D.,CorrectAnswer,Explanation,Image
-Question 1,Program Management,Quantity Survey,"A 227-ft length of canal is to be lined with concrete for erosion control. With 12% allowance for waste and overexcavation, the volume(cu.yd.) of concrete that must be delivered is most nearly:",234,280,292,327,D,"Compute the lined perimeter, multiply by thickness and length, convert to cubic yards, then include 12% waste.",Q1.jpg
-Question 2,Program Management,,"The budgeted labor amount for an excavation task is $4,000. The hourly labor cost is $50 per worker, and the workday is 8 hours. Two workers are assigned to excavate the material. The time (days) available for the workers to complete this task is most nearly:",3,4,5,12.5,C,,
-Question 3,Program Management,,"A bridge is to be jacked up to replace its bearings. The design requires a hydraulic ram with a minimum capacity of 1,000 kilonewtons (kN). The hydraulic rams that are available are rated in tons (2,000 lb/ton). The minimum size (tons) ram to use is most nearly:",1100,250,150,100,C,,
-Question 4,Program Management,,A CPM arrow diagram is shown below. Nine activities have been estimated with durations ranging from 5 to 35 days. The minimum time (days) required to finish the project is most nearly:,40,42,45,50,D,,Q4.png
-Question 5,Program Management,,"A paving company purchased an asphalt paving roller for $350,000 in 2008. Assuming an average inflation rate of 3 .5%, the actual replacement cost for an equivalent roller machine in the year 2025 would be",,,,,628000,,
-Question 6,Program Management,,"A track loader has an initial cost of $75,000 and a salvage value of $10,000 at the end of its expected life of 10 years. Based on the straight-line method of depreciation, at the end of the track loader's 8th year, its book value is most nearly:","$10,000 ","$15,000 ","$23,000 ","$48,750 ",C,,
-Question 7,Program Management,,"The total cost to construct a new highway is $ 6,987,500. The annual debt service to retire a bond in this amount over a 25-year period at 4% interest is most nearly:","$290,680 ","$363,350 ","$372,550 ","$447,270 ",D,,
-Question 8,Traffic Engineering,,"The following information applies to a four-lane urban freeway.
-Volume = 2,400 vph (in one direction)
-Peak-hour factor = 0.90
-Base free-flow speed = 60 mph
-5% truck traffic in peak hour
-12-ft lanes
-10-ft outside shoulders
-3 interchanges in 6 miles
-Level terrain
-No recreational vehicles
-The level of service (LOS) for the freeway is most nearly:",LOS A,LOS B,LOS C,LOS D,C,,
-Question 9,Traffic Engineering,,"The figure shows a major weave segment of a freeway. The following data apply:
-Flow rate A-C = 4,200 pcph
-Flow rate B-C = 600 pcph
-Flow rate A-D 500 pcph
-Flow rate B-D 400 pcph
-If the mean speed of the traffic in the weave segment is 56 mph and the segment is very long, the
-density (pc/mile/lane) in the middle of the segment is most nearly:",25,28,32,34,A,,Q9.png
-Question 10,Traffic Engineering,,"For a lane group at a signalized intersection, which of the following factors will change the saturation flow rate from the base saturation flow rate provided in the Highway Capacity Manual?",Lane widths of 11 ft,Level terrain,Peak hour factor of 0.92,Inclusion of left turns with protected phasing,D,,
-Question 11,Traffic Engineering,,"The one-lane approach to an intersection has a 27-sec green time, a 3-sec clearance time including all red time, and a 90-sec cycle. The saturation headway is 2.4 sec/vehicle, start-up lost time is 2 sec per phase, and the clearance lost time is 1 sec per phase. The capacity (vph) for this approach movement is most nearly:",840,825,675,450,D,,
-Question 12,Traffic Engineering,,A speed study concludes that the 85th percentile speed of free-flowing traffic is 56.2 mph. Which are the best posted speed limit signs that meet the guidance for speed limit signs?,,,,,"B,D",,
-Question 13,Traffic Engineering,,A speed study concludes that the 85th percentile speed of free-flowing traffic is 56.2 mph. Which are the best posted speed limit signs that meet the guidance for speed limit signs?,,,,,A,,Q13.png
-Question 14,Traffic Engineering,,"Continuous daily traffic counts on an urban arterial street (Street A) were recorded as shown in the following table:
-On a similar arterial street (Street B) in the same city, a total of 7,450 vehicles were counted in a 24-hour period on a Wednesday. The estimated average daily traffic volume for Street B for the week is most nearly:",6570,7080,7450,8450,A,,
-Question 15,Traffic Engineering,,"A multiple regression analysis for trip generation purposes shows the following relationship for
-the number of trips per household:
-Trips generated per household per day = 0.58 + 1.5P +2.24
-where:
-P = number of persons per household
-A =number of autos per household
-If a zone under study contains 600 households with an average of 4.1 persons and 2.3 autos for
-each household, the number of trips generated per day is
-Enter your response in the blank.",,,,,7050-7100,,Q15.png
-Question 16,Traffic Engineering,,An intersection had 25 reported traffic accidents from January 1 through September 30. The ADT for this intersection is shown in the following figure. The accident rate per million entering vehicles (RMEYV) for this intersection is most nearly:,4.6,3.4,0.5,0.2,,,
-Question 17,Traffic Engineering,,"A 10-ft-wide off-street pedestrian walkway has an effective walkway width of 6.5 ft. The peak 15-min pedestrian flow is 1,200 pedestrians. The average pedestrian speed is 280 ft/min. The platoon-adjusted LOS is most nearly:",,,,,,,
-Question 18,Traffic Engineering,,"A segment of a roadway has an average daily traffic of 12,350 and an annual growth rate of 7%. If this rate of traffic volume growth continues, the average daily traffic volume (vpd) in 10 years will be most nearly:",,,,,,,
-Question 19,Roadside and Cross Section Design,,"Match each value to its corresponding minimum horizontal clear-zone width (ft) for the
-roadway characteristics shown. Some values will be used more than once.",,,,,,,Q19.png
-Question 20,Roadside and Cross Section Design,,"An urban roadway section is curbed and enters a horizontal curve as shown. According to AASHTO, the recommended lateral offset (ft) from the face of the curb to a rigid object on the outside of the curve is most nearly:",1.5,4,6,12,,,
-Question 21,Roadside and Cross Section Design,,"A vehicle weighing 2,000 Ib traveling at a speed of 45 mph strikes a sand-filled barrel crash cushion system. The front barrel weighs 600 Ib. The speed (mph) of the vehicle after impact with the front barrel is most nearly:",35,32,14,10,,,Q21.png
-Question 22,,,,,,,,,,
-Question 23,Roadside and Cross Section Design,,A freeway off-ramp has a design speed of 50 mph. How wide should the paved right shoulder be?,,,,,,,Q23.png
-Question 24,Roadside and Cross Section Design,,"PCC paving is planned over a 12-in.-thick rock subgrade. Given the information on the figure and assuming the curb height is 6 in. above the gutter, the elevation (ft) of Point A is most nearly:",,,,,D,,
-Question 25,Roadside and Cross Section Design,,"For a project that includes curbs and adjacent sidewalks, the maximum curb ramp grade to meet Americans with Disabilities Act (ADA) requirements is:",,,,,A,,
-Question 26,Roadside and Cross Section Design,,Effective pedestrian safety and travel along highways and streets strategies include which of the following measures?,,,,,"A,C,D,E",,
-Question 27,Horizontal Design,,"The following information is for a proposed horizontal curve in a new subdivision:
-PI station = 12+40.00
-Degree of curve = 10°
-Deflection angle = 12°30""
-The station of the PT is most nearly:",12+79.80,12+80.10,13+02.00,13+64.75,C,,Q27.png
-Question 28,Horizontal Design,,"An existing highway has a historic site located at the PT of an existing curve with a PI located at Station 80+00, an external angle of 65°, and a radius of 1,200 ft. The curve must be relocated, moving the PI to Station 78+00. The external angle and the PC will remain the same. The radius (ft) of the new curve is most nearly:",263,314,886,1200,C,,
-Question 29,Horizontal Design,,An alert driver with a perception-reaction time of 2.5 sec is driving at the posted speed of 45 mph and must stop suddenly to avoid an obstacle in the roadway. An impaired driver with a perception-reaction time of 3.5 sec is traveling 10 mph over the speed limit. The increase in the distance (ft) traveled by the impaired driver before the brakes are applied is most nearly:,37,66,118,283,C,,Q29.png
-Question 30,Horizontal Design,,A section of a four-lane undivided highway forms a horizontal curve with a radius of 800 ft for the centerline of the inside lane. The highway is flat at this section and has a design speed of 45 mph. An architectural wall is being constructed by a local community center as shown in the figure. Assume a brake reaction time of 2.5 sec and a deceleration rate of 11.2 ft/sec?. The minimum distance (ft) that the architectural wall can be constructed from the centerline of the inside lane of the curve based on sight distance is most nearly:,15,21,28,38,B,,
-Question 31,Horizontal Design,,"A horizontal curve on a two-lane rural highway has the following characteristics:
-Design speed, V = 60 mph
-Radius (minimum) = 1,091 ft
-Coefticient of side friction = 0.12
-Lane width = 12 ft
-The rate of superelevation required for this curve is most nearly:",7%,10%,11%,33%,B,,
-Question 32,Horizontal Design,,"A four-lane undivided rural roadway is crowned at the centerline. Assume a 35-mph design speed, 2% crown, and 12-ft-wide lanes. The distance (ft) required to transition the roadway to a full 4.2% superelevation rate is most nearly:",80,120,180,240,C,,Q32.png
-Question 33,Horizontal Design,,"A compound curve is shown in the figure. The length of the radius (ft) of the second curve, Ry, is most nearly:",3490,3540,3850,4240,B,,Q33.png
-Question 34,Horizontal Design,,"A setofreverse curves is used in the construction of a new 400-ft-long bridge on an offset alignment. The west end of the new bridge will be 30 ft from PT 2. If the station of PC 1 is 10+50, the station at the center of the new bridge (Point A) is most nearly:",Station 14+95,Station 19+15,Station 23+15,Station 25+45,D,,Q34.png
-Question 35,Horizontal Design,,"On a ramp, a compound curve of maximum radius is required to avoid an existing communications tower between a tangent segment and a curve with a 200-ft radius. Based on the AASHTOrecommended ratio of compound curve radii, the minimum length (ft) of curve C: is most nearly:",60,90,120,180,C,,Q35.png
-Question 36,Vertical Design,,"For the sag vertical curve shown, the tangent slope at Station 14+00 is most nearly:",+0.53%,+1.23%,+2.12%,+2.77%,B,,Q36.png
-Question 37,Vertical Design,,The tangent vertical alignment of a section of proposed highway is shown in the figure. The station of the high point is most nearly:,35+00,42+00,43+40,45+15,C,,
-Question 38,Vertical Design,,"An overhead sign is located at the PVI station of a crest vertical curve. The grades are +3% and -2% with a vertical curve length of 500 ft. The PVI of the curve is at Station 85+00 with an elevation of 202.30. In order to provide a clearance of 16 ft, the minimum elevation of the bottom of the sign is most nearly:",214.14,215.18,217.68,218.3,B,,Q38.png
-Question 39,Vertical Design,,"The bridge shown is centered over the center railroad. The bridge girders are 60 in. tall and the bridge deck is 6 in. thick. The railroads have the same elevation. If the required clearance over a railroad is 23 ft, the minimum working point (WP) elevation (ft) of the left abutment is most nearly:",510.3,510.55,510.9,511.26,B,,Q39.png
-Question 40,Vertical Design,,The figure shows a centerline ground profile from Station 10+00 to Station 40+00. The preferred vertical alignment that would closely follow the existing ground profile through this section from Station 20+00 to Station 40+00 would be a:,Spiral curve,crest vertical curve ,sag vertical curve,compound curve,C,,Q40.png
-Question 41,Vertical Design,,"If the vertical curve shown has a design speed of 60 mph, the minimum length of curve (ft) required to provide adequate stopping sight distance is most nearly:",150,420,510,570,C,,Q41.png
-Question 42,Vertical Design,,"According to AASHTO, the passing sight distance (ft) for the vertical curve shown is most nearly:",1285,1130,780,680,C,,Q42.png
-Question 43,Vertical Design,,A roadway stream crossing with fixed street lighting is designed with a sag vertical curve with the intent to limit roadway fill. The minimum length L (ft) of the vertical curve for a 35-mph design speed is most nearly:,105,369,408,686,B,,
-Question 44,Vertical Design,,"A crest vertical curve originally designed to provide passing sight distance is experiencing drainage issues due to the high K value of the curve. If the two-lane, 50-mph design speed roadway is modified to provide only stopping sight distance, the decrease length L (ft) of the curve is _____. Enter your response in the blank.",,,,,289.5 to 290.5,,Q44.png
-Question 45,Intersection Design,,"A vehicle is approaching a train intersection at 45 mph as shown in the figure. Assume AASHTO-recommended design values for perception-reaction time. The stop line is located 15 ft from the nearside rail, and the driver is located 8 ft back from the front bumper of the vehicle. The required sight triangle distance (ft) along the highway for a vehicle to stop at the stop line for an approaching train is most nearly:",295,347,383,438,C,,
+Question ,Detail,A.,B.,C.,D.,CorrectAnswer,Image
+Question 1,"A freeway segment has the following data:
+Number of lanes = 3; 
+Design hourly volume = 4700 vph; 
+5% trucks; 
+3% buses; 
+Lane width = 11ft; 
+Shoulder width=6ft; 
+Average grade= + 3%; 
+Commuter traffic; 
+PHF = 0.92. 
+4 full cloverleaf interchanges in the 5 mile stretch adjacent to and centered on the segment. 
+The level of service is:",A,B,C,D,D,
+Question 2,"A stretch of highway experienced 12 crashes during 2008. ADT during 2008 was 15,600. Due to the significant number of crashes, the following three strategies were put in place:
+- Lane widening - expected CMF = 0.90
+- Parking restrictions - expected CMF = 0.75
+- Lighting improvement - expected CMF = 0.80
+If traffic grows by approximately 3% every year, the number of crashes expected in 2010 is most nearly:",3,5,7,9,C,
+Question 3,"The findings of a speed survey are summarized above: 
+The 85th percentile speed, (miles per hour) is most nearly",43.2,44.7,46.1,45.5,D,Q3.png
+Question 4,"The table below summarizes accident data for 4 different highway segments. For all segments, accident data has been summarized from 3 years. lf the budget has only enough money to fund improvements on two segments, which two segments qualify for funding?",Segments 2 and 4,Segments 2 and 3,Segments 1 and 3,Segments 1 and 4,A,Q4.png
+Question 5,"A car accelerates uniformly from rest to its peak speed of 70 mph. The acceleration rate is 8 mph/sec. After cruising a certain distance at peak speed, the vehicle brakes to rest, decelerating uniformly at 10 mph/sec. If the total distance traveled is 0.5 miles, the average running speed (mph) is most nearly:",48.7,51.2,53.6,57.4,C,
+Question 6,"A trip generation model is created from empirical data. The primary variables are X (households per auto), y (persons per household) and Z(household income in thousands of dollars). 
+The number of daily trips per household (T) is given by: T = 2.3 X+0.6 Y+0.02Z.  
+The total number of daily trips from a community of 250 households with 3.7 persons and 1.7 automobiles per household and an average household income of S134,000 is most nearly:",1050,1190,1310,1560,D,
+Question 7,"A signalized intersection has a 96 second cycle. The signal cycle has 4 phases, results for which are listed in the table below. Amber clearance time between successive phases = 4 seconds. Assume lost time per cycle = 3 seconds. 
+
+According to Webster's theory, the optimal cycle length (seconds) is",75,68,57,51,C,Q7.png
+Question 8,"A circular horizontal curve has radius, R = 1100 ft and deflection angle between tangents I= 34 ? 45' Rt. If the Pl is located at 23 + 12.52, the PT is located at most nearly:",22+16.41,26+35.32,26+56.71,30+75.62,B,
+Question 9,"A two-lane roadway has a horizontal circular curve (centerline radius 900 ft) as part of its alignment. At the location shown, a tree exists adjacent to the inside lane as shown. Lane width is 12 ft.",45,50,55,60,B,Q9.png
+Question 10,The maximum safe speed (mph) based on adequate stopping sight distance is most nearly:,7.8,6.2,5.1,3.5,B,
+Question 11,"A roadway alignment consists of a circular curve (radius 1780 ft). The maximum permitted superelevation is 8%. If the design speed on the highway is 55 mph, the recommended superelevation (percent)should be most nearly:",120+32.98,120+81.32,121+07.74,121+36.39,D,Q11.png
+Question 12,"A parabolic vertical curve is to connect a tangent of +5% to a gradient of -4%.lf the PVI is station 123+32.50 and the tangent offset at the PVT is 17.65 ft, the station of the PVC is most nearly:",5+38.90,7+65.65,12+81.25,15+07.90,C,
+Question 13,"A parabolic crest vertical curve connects a grade of +6%to a grade of -4% with the tangents intersecting at station 20 + 23.40 (elevation 245.43ft above sea level). The design speed on the highway is 60 mph. ln order to provide minimum required stopping sight distance, the location of the PVC needs to be most nearly:",15.7,15.2,14.6,13.9,A,Q13.png
+Question 14,The figure shows an unsignalized intersection between Thatcher Lane (2 lanes in each direction) and Fleet Street (one lane in each direction). The design speed on Thatcher Lane is 45 mph. Traffic on Thatcher Lane consists of 6% trucks. Stop signs on both approaches of Fleet Street control access to Thatcher Lane. The sight distance (feet) for a stopped passenger car on the northbound approach of Fleet Street to make a left turn onto Thatcher Lane is most nearly:,500,530,565,605,C,Q14.png
+Question 15,"The cross-section of a highway (ADT = 5000 vpd) is shown. The design speed on the highway is 55 mph. At the location of interest, the alignment curves to the left (radius 900ft). The lateral width X(feet) beyond the outside edge of the 6ft shoulders is most nearly. ",45,40,35,30,B,Q15.png
+Question 16,The minimum width (inches) of the solid white lines marking both edges of pedestrian crosswalks is:,3,4,6,8,C,
+Question 17,A 1-lane major street intersects with a 1-lane minor street at an at-grade intersection. Traffic counts were collected during 12 consecutive hours of a typical day. Which of the following statements are true?,Neither warrant 1 nor warrant 2 are met,Both warrants Land2 are met,Warrant 1 is met but warrant 2 is not,Warrant 1 is not met but warrant 2 is met,B,Q17.png
+Question 18,"According to the Manual of Uniform Traffic Control Devices, the average walking speed (feet per second) for pedestrians is most nearly:",3.5,4,4.5,5,A,
+Question 19,"A parabolic vertical curve joins a grade of -5% to a grade of +6%. The PVC is at station 53+12.50 and the PVI is at station 60+09.00. Based on rider comfort, what is the maximum recommended speed (mph) on the roadway?",65,70,75,80,C,
+Question 20,"A stream of 10 vehicles has their speed measured by recording the time to traverse a 300 ft stretch of a roadway. The speeds (mph) recorded are 45, 54, 47, 62, 48, 44, 50, 45, 44, 60. The average space mean speed (mph) is most nearly:",51.2,50.4,49.9,49.2,D,
+Question 21,"Citizens of a township have three choices for commuting to the employment zone defined as ‘downtown’, which is a distance of 12 miles away. The choices are (1) driving, (2)commuter rail and (3) a suburban bus line. The utility values for the three modes, based on a factored sum of attributes such as time, cost, etc. are -1.23 for driving, -2.11 for commuter rail and -1.89 for the bus line. The total number of commuters originating from the community is 820. The number of driving trips expected is most nearly:",425,303,255,153,A,
+Question 22,Traffic counts were obtained in 15-minute intervals and recorded as shown in the table. The peak hour factor is most nearly:,0.92,0.86,1.16,1.08,A,Q22.png
+Question 23,"A two-lane highway has 12 ft wide lanes and carries significant truck traffic. The design vehicle is the WB-62 truck (interstate semitrailer). At a particular location, the alignment consists of a circular curve of radius 1090 ft. If the design speed is 60 mph, the roadway widening (feet) required at this location is most nearly:",0,2,3,4,C,
+Question 24,"The 48-hour traffic count for an urban arterial result is a count of 20,890 veh/day. The seasonal factor is 0.88 and the axle correction factor is 0.92. If the K value for similar roadways is 9.5%, the design hourly volume (veh/hr) should be most nearly:",700,1250,1400,1600,D,
+Question 25,"ln the 2010 edition of the Highway Capacity Manual, the pedestrian link LOS score is based on:","pedestrian volume, link gradient and cross section factor","vehicular volume, vehicle speed and cross section factor","vehicular volume, pedestrian volume and vehicle speed","pedestrian volume, vehicular volume and link gradient",B,
+Question 26,The data from a weigh station consists of axle load data from 125 trucks. All axles fell into either single axle or tandem-axle varieties. The truck factor (TF) is most nearly:,0.11,0.36,2.79,9.2,B,Q26.png
+Question 27,Which of the following statement is/are true for a continuously reinforced concrete pavement?,All of them,"I, III and IV only","I, III, IV and V only",I and IV only,B,
+Question 28,The results of a standard Proctor test are summarized in the figure. A sample of soil has volume = 0.3 ft^3 and has water content = 15%. The weight of the soil sample (lb.) is most nearly:,32.1,30.2,28.6,25.9,A,Q28.png
+Question 29,The mass diagram shown below represents the earthwork for a highway project. Stations are marked every 100 feet. Which of the following statements is/are true?; 1. Earthwork is balanced between stations 0 + 00 and 12 + 00; 2. Station 5 + 00 represents a transition from a fill to a cut; 3.Station 9 + 00 represents a transition from a fill to a cut,All of them,I and II only,II and III only,I and III only,D,Q29.png
+Question 30,A two-lane freeway segment with a single-lane on ramp followed by a single-lane off ramp is shown. All indicated volumes are hourly volumes. PHF on the freeway is 0.88 and on the ramps is 0.95.,0.25,0.35,0.65,0.75,A,Q30.png
+Question 31,"A trapezoidal open channel conveys a flow rate = 400,000 gal/min. The Manning's n = 0.015.The bottom width of the channel = 20 ft and longitudinal slope of the channel floor is 0.8%. The side slopes are 2:1. The depth of flow (feet) is most nearly:",5,4.25,3.75,2.5,D,Q31.png
+Question 32,A stream collects runoff from a watershed area A = 325 acres. The table below shows discharge (ft3/sec) recorded in the stream during the period t = 0 to t = 5 hours after a rainfall event. The average depth of runoff (inches) from the watershed is most nearly:,0.36,0.54,0.67,1.04,C,Q32.png
+Question 33,Particle size distribution of a soil sample is summarized in the table below. The fines were tested using Atterberg apparatus to obtain the following results: Liquid limit 45 and Plastic limit 27. The classification of the soil according to the AASHTO Soil Classification system is:,A-1-a,A-4,A-2-5,A-2-7,D,Q33.png
+Question 34,"A single-lane roundabout (single entry lane conflicting with a single circulating lane) has a conflicting volume = 230 pc/h. The capacity (pc/h) of the entering lane, adjusted for heavy vehicles, is most nearly:",865,900,945,1010,B,
+Question 35,Which of the following is NOT an objective for traffic barriers?,Increasing capacity,Separating opposing flow,Channeling various modes of traffic flow,work zone safety,A,
+Question 36,"For a newly constructed curb ramp of length !2feet,ADA requirements limit the maximum ramp slope (percent) to:",5,6.67,8.33,10,C,
+Question 37,"According to ADA accessibility guidelines, the minimum number of handicapped accessible spaces in a parking lot which accommodates a total of 630 vehicles is most nearly:",7,9,10,13,D,
+Question 38,"The figure shows a signalized intersection between Main Street (2 lanes in each direction) and North Avenue (one lane in each direction). The design speed on Main Street is 45 mph, and traffic consists of 6% trucks. The signal cycle length for the intersection is 75 seconds. The pedestrian flow rate at the N-S crosswalk is 400 ped/hr. and the effective 'walk' time for the minor street through movement is 15 seconds. The minimum green time (seconds) for the north south signal phase based on pedestrian crossing time on the N-S crosswalk is most nearly:",19,26,13,21,A,Q38.png
+Question 39,"According to the Manual of Uniform Traffic Control Devices, 2009, a temporary traffic control designated 'long-term stationary' is one that occupies a fixed work zone for a period exceeding",3 days,4 days,5 days,7 days,A,
+Question 40,"A structure has been examined to determine the need for rehabilitation. The related costs are summarized below:
+- Current annual costs = $540,000
+- Estimated rehabilitation cost = $350,000
+- Annual costs projected after rehabilitation = $15,000
+- Expected useful life remaining = 20 years
+- projected increase in residual value (at end of useful life) = $200,000
+The return on investment (ROI) for performing the rehabilitation is most nearly:",5%,6%,7%,8%,B,

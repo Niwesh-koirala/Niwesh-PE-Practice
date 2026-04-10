@@ -41,6 +41,7 @@ const els = {
   nextBtn: document.getElementById("nextBtn"),
   clearAnswerBtn: document.getElementById("clearAnswerBtn"),
   reviewScreenBtn: document.getElementById("reviewScreenBtn"),
+  submitExamBtn: document.getElementById("submitExamBtn"),
   endExamBtn: document.getElementById("endExamBtn"),
   reviewOverlay: document.getElementById("reviewOverlay"),
   reviewGrid: document.getElementById("reviewGrid"),
@@ -69,6 +70,12 @@ const els = {
   calculatorOverlay: document.getElementById("calculatorOverlay"),
   closeCalculatorBtn: document.getElementById("closeCalculatorBtn"),
   calcDisplay: document.getElementById("calcDisplay"),
+  resultsOverlay: document.getElementById("resultsOverlay"),
+  closeResultsBtn: document.getElementById("closeResultsBtn"),
+  resultsScore: document.getElementById("resultsScore"),
+  resultsPercent: document.getElementById("resultsPercent"),
+  resultsMessage: document.getElementById("resultsMessage"),
+  resultsSummary: document.getElementById("resultsSummary"),
   setupOverlay: document.getElementById("setupOverlay"),
   sectionChecklist: document.getElementById("sectionChecklist"),
   selectAllSectionsBtn: document.getElementById("selectAllSectionsBtn"),
@@ -172,19 +179,55 @@ function parseCsvLine(line) {
 
 function parseCsv(text) {
   const cleaned = String(text || "").replace(/^\uFEFF/, "").replace(/\r\n/g, "\n").replace(/\r/g, "\n");
-  const rawLines = cleaned.split("\n").filter(line => line.trim() !== "");
-  if (!rawLines.length) return [];
-  const headers = parseCsvLine(rawLines[0]).map(h => h.trim());
+  if (!cleaned.trim()) return [];
+
   const rows = [];
-  for (let i = 1; i < rawLines.length; i += 1) {
-    const values = parseCsvLine(rawLines[i]);
-    const row = {};
-    headers.forEach((header, index) => {
-      row[header] = (values[index] ?? "").trim();
-    });
-    rows.push(row);
+  let row = [];
+  let cell = "";
+  let inQuotes = false;
+
+  for (let i = 0; i < cleaned.length; i += 1) {
+    const char = cleaned[i];
+
+    if (char === '"') {
+      if (inQuotes && cleaned[i + 1] === '"') {
+        cell += '"';
+        i += 1;
+      } else {
+        inQuotes = !inQuotes;
+      }
+      continue;
+    }
+
+    if (char === "," && !inQuotes) {
+      row.push(cell);
+      cell = "";
+      continue;
+    }
+
+    if (char === "\n" && !inQuotes) {
+      row.push(cell);
+      if (row.some(value => String(value).trim() !== "")) rows.push(row);
+      row = [];
+      cell = "";
+      continue;
+    }
+
+    cell += char;
   }
-  return rows;
+
+  row.push(cell);
+  if (row.some(value => String(value).trim() !== "")) rows.push(row);
+  if (!rows.length) return [];
+
+  const headers = rows[0].map(header => String(header).trim());
+  return rows.slice(1).map(values => {
+    const parsed = {};
+    headers.forEach((header, index) => {
+      parsed[header] = String(values[index] ?? "").trim();
+    });
+    return parsed;
+  });
 }
 
 function firstDefined(row, names) {
@@ -551,6 +594,69 @@ function closeReview() {
   els.reviewOverlay.classList.add("hidden");
 }
 
+function openResults(score) {
+  const percent = score.total ? Math.round((score.correct / score.total) * 100) : 0;
+  const message = percent < 70
+    ? 'You got this! Try once more. "Success is the sum of small efforts, repeated day in and day out."'
+    : "Great job!";
+  els.resultsScore.textContent = `${score.correct} / ${score.total}`;
+  els.resultsPercent.textContent = `${percent}%`;
+  els.resultsMessage.textContent = message;
+  els.resultsSummary.innerHTML = `
+    <div><strong>Correct:</strong> ${score.correct}</div>
+    <div><strong>Incorrect:</strong> ${score.incorrect}</div>
+    <div><strong>Unanswered:</strong> ${score.unanswered}</div>
+  `;
+  els.resultsOverlay.classList.remove("hidden");
+}
+
+function closeResults() {
+  els.resultsOverlay.classList.add("hidden");
+}
+
+function calculateScore() {
+  let correct = 0;
+  let incorrect = 0;
+  let unanswered = 0;
+
+  questions.forEach(question => {
+    const selected = String(examState.answers[question.uid] || "").trim().toUpperCase();
+    const expected = String(question.correctAnswer || "").trim().toUpperCase();
+
+    if (!selected) {
+      unanswered += 1;
+      return;
+    }
+
+    if (selected === expected && expected) {
+      correct += 1;
+    } else {
+      incorrect += 1;
+    }
+  });
+
+  return {
+    total: questions.length,
+    correct,
+    incorrect,
+    unanswered
+  };
+}
+
+function submitExam() {
+  if (!questions.length) return;
+
+  const score = calculateScore();
+  if (score.unanswered > 0) {
+    els.feedbackArea.textContent = `Answer all questions before submitting. ${score.unanswered} remaining.`;
+    els.feedbackArea.classList.add("error");
+    return;
+  }
+
+  closeReview();
+  openResults(score);
+}
+
 function renderReferenceTab() {
   const showHandbook = examState.activeRefTab === "handbook";
   els.handbookView.classList.toggle("active", showHandbook);
@@ -665,6 +771,7 @@ function bindEvents() {
   });
 
   els.reviewScreenBtn.addEventListener("click", openReview);
+  els.submitExamBtn.addEventListener("click", submitExam);
   els.closeReviewBtn.addEventListener("click", closeReview);
   els.endReviewBtn.addEventListener("click", closeReview);
   els.reviewAllBtn.addEventListener("click", () => renderReviewGrid("all"));
@@ -733,8 +840,12 @@ function bindEvents() {
 
   els.calculatorBtn.addEventListener("click", () => els.calculatorOverlay.classList.remove("hidden"));
   els.closeCalculatorBtn.addEventListener("click", () => els.calculatorOverlay.classList.add("hidden"));
+  els.closeResultsBtn.addEventListener("click", closeResults);
   els.calculatorOverlay.addEventListener("click", event => {
     if (event.target === els.calculatorOverlay) els.calculatorOverlay.classList.add("hidden");
+  });
+  els.resultsOverlay.addEventListener("click", event => {
+    if (event.target === els.resultsOverlay) closeResults();
   });
 
   document.querySelectorAll("[data-calc]").forEach(btn => {
